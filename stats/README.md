@@ -6,7 +6,7 @@
 
 <br>
 
-### ⌬ **Last refreshed:** 2027-01-01 23:21 UTC
+### ⌬ **Last refreshed:** 2027-01-02 05:15 UTC
 
 <br>
 
@@ -26,10 +26,10 @@
 
 | File | Last modified |
 |---|---|
-| `followers.json` | 2027-01-01 23:21 UTC |
-| `following.json` | 2027-01-01 23:21 UTC |
-| `fans.json` | 2027-01-01 23:21 UTC |
-| `non_followers.json` | 2027-01-01 23:21 UTC |
+| `followers.json` | 2027-01-02 05:15 UTC |
+| `following.json` | 2027-01-02 05:15 UTC |
+| `fans.json` | 2027-01-02 05:15 UTC |
+| `non_followers.json` | 2027-01-02 05:15 UTC |
 
 <br>
 
